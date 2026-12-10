@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Kevin Alejandro Morado Ortega, desarrollador web">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#14245c"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <!-- olas animadas -->
+    <path fill="#38bdf8" fill-opacity="0.16" d="M-600 230 Q-450 190 -300 230 T0 230 T300 230 T600 230 T900 230 T1200 230 T1500 230 T1800 230 V320 H-600Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#818cf8" fill-opacity="0.18" d="M-600 255 Q-450 225 -300 255 T0 255 T300 255 T600 255 T900 255 T1200 255 T1500 255 T1800 255 V320 H-600Z">
+      <animateTransform attributeName="transform" type="translate" from="600 0" to="0 0" dur="20s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#22d3ee" fill-opacity="0.12" d="M-600 280 Q-450 255 -300 280 T0 280 T300 280 T600 280 T900 280 T1200 280 T1500 280 T1800 280 V320 H-600Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <!-- puntos flotantes -->
+    <g fill="#e0f2fe">
+      <circle cx="140" cy="70" r="3" opacity="0.7"><animate attributeName="cy" values="70;50;70" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="40" r="2" opacity="0.6"><animate attributeName="cy" values="40;62;40" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="55" r="3" opacity="0.6"><animate attributeName="cy" values="55;35;55" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="85" r="2.5" opacity="0.7"><animate attributeName="cy" values="85;65;85" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1100" cy="40" r="2" opacity="0.5"><animate attributeName="cy" values="40;60;40" dur="6.5s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- símbolos de código -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="64" fill="#7dd3fc" fill-opacity="0.22">
+      <text x="1010" y="170">&lt;/&gt;<animate attributeName="fill-opacity" values="0.15;0.35;0.15" dur="4s" repeatCount="indefinite"/></text>
+      <text x="60" y="120" font-size="48">{ }<animate attributeName="fill-opacity" values="0.12;0.3;0.12" dur="5s" repeatCount="indefinite"/></text>
+    </g>
+    <!-- nombre -->
+    <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" text-anchor="middle">
+      <text x="600" y="112" font-size="50" font-weight="700" fill="url(#txt)">Kevin Alejandro Morado Ortega
+        <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+      </text>
+    </g>
+    <!-- línea que se dibuja -->
+    <rect x="450" y="128" height="3" rx="1.5" fill="#38bdf8">
+      <animate attributeName="width" values="0;300" dur="1.4s" fill="freeze"/>
+    </rect>
+    <!-- frases que rotan -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#e2e8f0" text-anchor="middle">
+      <text x="600" y="180" opacity="0">Desarrollo web full stack Jr
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.06;0.30;0.36;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="180" opacity="0">React · Next.js · TypeScript
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.39;0.63;0.69;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.33;0.39;0.63;0.69;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="180" opacity="0">Supabase · Firebase · SQL · Power BI
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.95;1" dur="12s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10" keyTimes="0;0.66;0.72;0.95;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#94a3b8" text-anchor="middle">
+      <text x="600" y="218">Lic. en Tecnologías de la Información · UAT · Ciudad Victoria, México</text>
+    </g>
+  </g>
+</svg>
