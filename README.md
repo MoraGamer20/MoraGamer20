@@ -34,8 +34,6 @@ Soy egresado de la **Licenciatura en Tecnologías de la Información** en la Uni
 | ✂️ **Barbería Victoria** | Aplicación web para una barbería | Next.js, TypeScript, Firebase, Tailwind | [Código](https://github.com/MoraGamer20/barberia-victoria) · [Demo](https://barberia-victoria.vercel.app) |
 | 🏠 **Casa** | Plataforma de tareas del hogar con puntos, bonos por eficiencia y gráficas | React, Firebase, Recharts | [Código](https://github.com/MoraGamer20/casa) |
 | 🎟️ **Gestor de Eventos y Asientos** | Sistema institucional para organizar eventos, asistentes y asientos (proyecto UAT) | HTML, CSS, JavaScript | [Código](https://github.com/MoraGamer20/gestor-de-eventos) |
-| 🎵 **Mi App Música** | Aplicación web para organizar música personal | React, TypeScript, Vite, Express | [Código](https://github.com/MoraGamer20/miappmusica) · [Demo](https://miappmusica.vercel.app) |
-| 📋 **Control de inventario y horarios** | Aplicación familiar con vista compartida y panel de administrador | React, TypeScript, Supabase | [Código](https://github.com/MoraGamer20/pastillas-abuela) · [Demo](https://pastillas-abuela.vercel.app) |
 
 ## 🎓 Formación
 
